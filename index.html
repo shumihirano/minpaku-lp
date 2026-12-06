@@ -429,6 +429,22 @@ if(location.hostname==='minpaku-interior.com'){(function(w,d,s,l,i){w[l].push({'
 .lgbx-close{position:absolute;top:10px;right:10px;z-index:4;width:38px;height:38px;border:none;border-radius:50%;background:rgba(255,255,255,.92);color:#12303a;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.2);}
 .lgbx-close:hover{background:#fff;}
 @media(max-width:600px){.lgbx{padding:0;align-items:flex-end;}.lgbx-card{max-height:94vh;border-radius:16px 16px 0 0;}.lgbx-stage{border-radius:16px 16px 0 0;}.lgbx-img{border-radius:16px 16px 0 0;aspect-ratio:4/3;}.lgbx-nav{width:38px;height:38px;font-size:22px;}.lgbx-body{padding:16px 18px 24px;}.lgbx-body h3{font-size:17px;}}
+
+/* === LINE導線強化 (261206 CRO) === */
+.btn-line{background:#06C755;color:#fff;border-color:#06C755;}
+.btn-line:hover{background:#05b64c;color:#fff;transform:translateY(-2px);}
+.line-first{background:#fff;border:1px solid var(--line);border-left:4px solid #06C755;border-radius:8px;padding:16px 18px;margin-bottom:22px;}
+.line-first .lf-lead{font-size:14px;color:var(--ink);margin:0 0 12px;line-height:1.75;}
+.line-first .lf-lead b{color:#06a84a;}
+.line-first .btn-line{width:100%;padding:15px;font-size:15px;}
+.line-first .lf-or{font-size:12px;color:var(--ink-soft);text-align:center;margin:11px 0 0;}
+.lgbx-ctas{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:4px;}
+.lgbx-ctas .lgbx-cta{margin:0;}
+.lgbx-line{background:#06C755!important;}
+.lgbx-line:hover{background:#05b64c!important;}
+.faq-cta{margin-top:30px;text-align:center;background:var(--sand);border:1px solid var(--line);border-radius:10px;padding:22px 18px;}
+.faq-cta p{font-size:14.5px;color:var(--ink);margin:0 0 14px;line-height:1.7;}
+@media(max-width:600px){.lgbx-ctas{flex-direction:column;}.lgbx-ctas .lgbx-cta{width:100%;}}
 </style>
 
 <!-- ===== ICON SPRITE ===== -->
@@ -1061,6 +1077,7 @@ l3 129 -35 -22 c-19 -11 -41 -21 -50 -21 -8 0 -35 20 -59 44 -33 34 -52 45
         <details class="qa reveal"><summary><span class="q">Q</span><span>一部の工程だけお願いできますか？</span><span class="icn" aria-hidden="true"></span></summary><div class="a">可能です。コンセプト設計だけ、商品選定・代理購入だけ、撮影だけ、といったように、必要な工程だけを組み合わせてご依頼いただけます。</div></details>
         <details class="qa reveal"><summary><span class="q">Q</span><span>OTA（Airbnb・楽天トラベル等）の掲載用の写真もお願いできますか？</span><span class="icn" aria-hidden="true"></span></summary><div class="a">はい、お任せください。設営完了後、Airbnbなどの一覧画面で“選ばれる一枚目”を意識してスタイリングを整え、掲載用写真の撮影まで行います（全国の提携カメラマンが撮影）。設営と撮影を前提に、小物の配置や照明まで作り込めるのが強みです。撮影のみのご依頼も承ります（オプション）。</div></details>
       </div>
+      <div class="faq-cta reveal"><p>料金や進め方で気になることは、<b>LINEで気軽に</b>聞けます。</p><a class="btn btn-line" href="https://lin.ee/TBSjXGu" target="_blank" rel="noopener">LINEで無料相談する</a></div>
     </div>
   </section>
 
@@ -1089,6 +1106,7 @@ l3 129 -35 -22 c-19 -11 -41 -21 -50 -21 -8 0 -35 20 -59 44 -33 34 -52 45
           </div>
         </aside>
         <div class="reveal">
+          <div class="line-first"><p class="lf-lead">フォーム入力が手間な方は、<b>LINEで物件の写真を送るだけ</b>でもOK。最短でご相談いただけます。</p><a class="btn btn-line" href="https://lin.ee/TBSjXGu" target="_blank" rel="noopener">LINEで無料相談する</a><p class="lf-or">または、下のフォームからメールでご相談ください。</p></div>
           <form id="lpform" novalidate>
             <div class="frow">
               <div class="field"><label for="name">お名前<span class="req">必須</span></label><input id="name" name="name" type="text" autocomplete="name" required placeholder="山田 太郎"></div>
@@ -1281,7 +1299,7 @@ window.__WG__={
   bx.innerHTML='<div class="lgbx-card"><button class="lgbx-close" type="button" aria-label="閉じる">×</button>'+
     '<div class="lgbx-stage"><img class="lgbx-img" alt=""><button class="lgbx-nav lgbx-prev" type="button" aria-label="前の写真">‹</button><button class="lgbx-nav lgbx-next" type="button" aria-label="次の写真">›</button><div class="lgbx-count"><span class="cur">1</span>/<span class="tot">1</span></div></div>'+
     '<div class="lgbx-dots"></div>'+
-    '<div class="lgbx-body"><span class="lgbx-cat"></span><h3></h3><p></p><div class="lgbx-tags"></div><a class="lgbx-cta" href="#contact">この事例について相談する</a><div class="lgbx-note">近い条件の物件での可否・費用感も、お気軽にご相談ください。</div></div></div>';
+    '<div class="lgbx-body"><span class="lgbx-cat"></span><h3></h3><p></p><div class="lgbx-tags"></div><div class="lgbx-ctas"><a class="lgbx-cta" href="#contact">この事例について相談する</a><a class="lgbx-cta lgbx-line" href="https://lin.ee/TBSjXGu" target="_blank" rel="noopener">LINEで相談</a></div><div class="lgbx-note">近い条件の物件での可否・費用感も、お気軽にご相談ください。</div></div></div>';
   document.body.appendChild(bx);
   var cardEl=bx.querySelector('.lgbx-card'),imgEl=bx.querySelector('.lgbx-img'),catEl=bx.querySelector('.lgbx-cat'),h3El=bx.querySelector('.lgbx-body h3'),pEl=bx.querySelector('.lgbx-body p'),tagsEl=bx.querySelector('.lgbx-tags'),closeEl=bx.querySelector('.lgbx-close'),ctaEl=bx.querySelector('.lgbx-cta');
   var stageEl=bx.querySelector('.lgbx-stage'),prevEl=bx.querySelector('.lgbx-prev'),nextEl=bx.querySelector('.lgbx-next'),countEl=bx.querySelector('.lgbx-count'),curEl=bx.querySelector('.lgbx-count .cur'),totEl=bx.querySelector('.lgbx-count .tot'),dotsEl=bx.querySelector('.lgbx-dots');
@@ -1335,7 +1353,7 @@ window.__WG__={
     card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openCard(card);}});
   });
   closeEl.addEventListener('click',closeBx);
-  ctaEl.addEventListener('click',closeBx);
+  bx.querySelectorAll('.lgbx-cta').forEach(function(el){el.addEventListener('click',closeBx);});
   bx.addEventListener('click',function(e){if(e.target===bx)closeBx();});
   document.addEventListener('keydown',function(e){
     if(!bx.classList.contains('open'))return;
