@@ -190,8 +190,7 @@ if(location.hostname==='minpaku-interior.com'){(function(w,d,s,l,i){w[l].push({'
   .jp .pin-ring{fill:none;stroke:var(--brass);stroke-width:5;opacity:.55;transform-origin:center;transform-box:fill-box;animation:ping 2.6s ease-out infinite}
   @keyframes ping{0%{transform:scale(.4);opacity:.6}70%{transform:scale(2.4);opacity:0}100%{opacity:0}}
   @media (prefers-reduced-motion:reduce){.jp .pin-ring{animation:none;opacity:.3}}
-  .okinawa-inset{fill:none;stroke:var(--green);stroke-width:6;stroke-dasharray:14 12;opacity:.5}
-  .jp .okinawa-label{fill:var(--green);font-family:"Zen Kaku Gothic New",sans-serif}
+  .okinawa-line{fill:none;stroke:var(--green);stroke-width:2.5;stroke-linejoin:round;opacity:.35}
   .map-side .area-big{font-family:var(--f-serif);font-weight:600;font-size:clamp(56px,9vw,92px);color:var(--green);line-height:.9;letter-spacing:.02em}
   .map-side .area-big span{font-family:var(--f-disp);display:block;font-size:.28em;letter-spacing:.24em;color:var(--brass);text-transform:uppercase;margin-bottom:10px;font-weight:600}
   .map-side p{margin-top:20px;color:var(--ink-soft);font-size:14.5px;line-height:1.9;max-width:42ch}
@@ -200,6 +199,11 @@ if(location.hostname==='minpaku-interior.com'){(function(w,d,s,l,i){w[l].push({'
   .region-list li .ic{font-size:17px;color:var(--brass);flex:none;margin-top:2px}
   .region-list li b{font-weight:600}
   .region-list li small{display:block;color:var(--ink-soft);font-size:12px}
+
+  .area-pref{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+  .map-side .area-pref-names{margin:0;font-family:var(--f-disp);font-weight:600;font-size:clamp(16px,2vw,21px);line-height:1.6;color:var(--green);max-width:none}
+  .map-side .area-pref-text{margin-top:6px;max-width:none}
+  .area-pref span{display:inline-block}
 
   /* ===== FLOW ===== */
   .flow{background:var(--sand)}
@@ -1002,14 +1006,14 @@ l3 129 -35 -22 c-19 -11 -41 -21 -50 -21 -8 0 -35 20 -59 44 -33 34 -52 45
 
             <!-- pins: 北海道 / 東京・神奈川 / 河口湖 / 京都・大阪 / 福岡 / 沖縄(inset) -->
             <g>
-              <circle class="pin-ring" cx="805" cy="125" r="9"/><circle class="pin" cx="805" cy="125" r="9"/>
+              <circle class="pin-ring" cx="787" cy="129" r="9"/><circle class="pin" cx="787" cy="129" r="9"/>
               <circle class="pin-ring" cx="685" cy="652" r="9"/><circle class="pin" cx="685" cy="652" r="9"/>
               <circle class="pin-ring" cx="632" cy="676" r="9"/><circle class="pin" cx="632" cy="676" r="9"/>
-              <circle class="pin-ring" cx="505" cy="748" r="9"/><circle class="pin" cx="505" cy="748" r="9"/>
-              <circle class="pin-ring" cx="360" cy="775" r="9"/><circle class="pin" cx="360" cy="775" r="9"/>
-              <rect class="okinawa-inset" x="70" y="838" width="150" height="120" rx="10"/>
-              <circle class="pin-ring" cx="120" cy="898" r="9"/><circle class="pin" cx="120" cy="898" r="9"/>
-              <text class="okinawa-label" x="145" y="903" font-size="34" font-weight="700">沖縄</text>
+              <circle class="pin-ring" cx="461" cy="719" r="9"/><circle class="pin" cx="461" cy="719" r="9"/>
+              <circle class="pin-ring" cx="172" cy="803" r="9"/><circle class="pin" cx="172" cy="803" r="9"/>
+              <g transform="translate(48 6)"><polyline class="okinawa-line" points="318,1004 318,884 352,850 486,850"/>
+              <path fill="currentColor" d="M442.1 870.0C444.8 870.5 451.2 878.0 452.4 881.6C453.7 885.1 452.6 890.5 450.9 894.8C449.3 899.0 443.8 907.2 440.6 911.2C437.4 915.3 432.4 920.4 428.8 922.8C425.2 925.2 418.5 925.9 415.5 927.8C412.5 929.6 410.9 934.2 408.1 936.0C405.4 937.8 399.7 939.2 396.3 940.1C392.9 941.1 386.8 941.1 384.5 942.6C382.2 944.1 379.8 949.0 380.1 950.9C380.3 952.7 384.3 954.1 386.0 955.8C387.7 957.4 391.7 961.0 391.9 962.4C392.1 963.8 389.3 965.7 387.4 965.7C385.5 965.7 380.7 961.5 378.6 962.4C376.5 963.3 373.9 969.5 372.7 972.3C371.4 975.1 368.9 980.3 369.7 982.2C370.6 984.1 377.9 984.1 378.6 985.5C379.2 986.9 376.0 990.7 374.2 992.1C372.3 993.5 367.2 994.2 365.3 995.4C363.4 996.6 362.5 999.6 360.9 1000.4C359.2 1001.1 354.7 1002.0 353.5 1000.4C352.2 998.7 351.8 992.1 352.0 988.8C352.2 985.5 353.7 980.1 355.0 977.3C356.2 974.4 359.2 971.8 360.9 969.0C362.5 966.2 366.1 960.3 366.8 957.5C367.4 954.6 366.1 951.6 365.3 949.2C364.4 946.8 359.8 942.4 360.9 940.9C361.9 939.5 369.7 940.8 372.7 939.3C375.6 937.8 378.6 932.1 381.5 930.2C384.5 928.3 390.8 927.9 393.3 926.1C395.9 924.3 399.5 919.7 399.3 917.9C399.0 916.0 394.0 914.6 391.9 912.9C389.8 911.3 385.1 908.4 384.5 906.3C383.9 904.2 385.5 899.2 387.4 898.1C389.3 896.9 394.8 897.1 397.8 898.1C400.7 899.0 405.2 903.9 408.1 904.7C411.1 905.4 416.1 904.9 418.5 903.0C420.8 901.1 422.3 895.0 424.4 891.5C426.5 887.9 430.7 881.3 433.2 878.3C435.8 875.2 439.3 869.5 442.1 870.0Z"/><ellipse cx="373" cy="895" rx="6" ry="3" fill="currentColor"/>
+              <circle class="pin-ring" cx="389" cy="906" r="9"/><circle class="pin" cx="389" cy="906" r="9"/></g>
             </g>
           </svg>
         </div>
@@ -1024,7 +1028,11 @@ l3 129 -35 -22 c-19 -11 -41 -21 -50 -21 -8 0 -35 20 -59 44 -33 34 -52 45
             <li><svg class="ic"><use href="#i-map"/></svg><span><b>中国・四国・九州</b><small>福岡 ほか</small></span></li>
             <li><svg class="ic"><use href="#i-map"/></svg><span><b>沖縄</b><small>離島リゾートエリア</small></span></li>
           </ul>
-          <p style="font-size:12.5px;margin-top:18px">※ 一部地域は出張費が発生する場合があります。</p>
+          <div class="area-pref">
+            <p class="area-pref-names"><span>福岡・岡山・広島・愛知・山梨をはじめ、</span><span>全国どこでもご相談ください。</span></p>
+            <p class="area-pref-text"><span>ホテル・旅館・一棟貸しの内装も承ります。</span></p>
+          </div>
+          <p style="font-size:12.5px;margin-top:18px;max-width:none">※ 一部地域は出張費が発生する場合があります。</p>
         </div>
       </div>
     </div>
@@ -1071,7 +1079,7 @@ l3 129 -35 -22 c-19 -11 -41 -21 -50 -21 -8 0 -35 20 -59 44 -33 34 -52 45
         <h2 class="sec-title">よくあるご質問</h2>
       </div>
       <div class="faq-list">
-        <details class="qa reveal" open><summary><span class="q">Q</span><span>対応エリアはどこまでですか？</span><span class="icn" aria-hidden="true"></span></summary><div class="a">全国対応です。北海道から沖縄まで、別荘地・セカンドハウスエリアを含めて納品実績があります（富良野・旭川・河口湖・京都・大阪ほか）。※東京・大阪以外は別途交通費を申し受けます。</div></details>
+        <details class="qa reveal" open><summary><span class="q">Q</span><span>対応エリアはどこまでですか？</span><span class="icn" aria-hidden="true"></span></summary><div class="a">全国対応です。北海道から沖縄まで、別荘地・セカンドハウスエリアを含めて納品実績があります（富良野・旭川・河口湖・京都・大阪ほか）。福岡・岡山・広島・愛知・山梨をはじめ、全国どこでもご相談いただけます。※東京・大阪以外は別途交通費を申し受けます。</div></details>
         <details class="qa reveal"><summary><span class="q">Q</span><span>料金はいくらくらいかかりますか？</span><span class="icn" aria-hidden="true"></span></summary><div class="a">物件の規模・仕様・商品グレードによって変わるため、一律ではご案内していません。<b>図面・平米数・想定定員</b>をお送りいただければ、概算費用とスケジュールをご提示します。ご予算に合わせた調整も可能ですので、まずはお気軽に<a href="#contact">ご相談</a>ください。</div></details>
         <details class="qa reveal"><summary><span class="q">Q</span><span>見積もりだけでも相談できますか？</span><span class="icn" aria-hidden="true"></span></summary><div class="a">はい、もちろんです。ヒアリングから概算のお見積もり・ご提案まで承ります。図面・平米数・想定定員をお送りいただければ、概算予算とスケジュールをご案内します。「まだ検討段階」「相見積もり中」という方も、お気軽に<a href="#contact">ご相談</a>ください。</div></details>
         <details class="qa reveal"><summary><span class="q">Q</span><span>どこまで対応してもらえますか？</span><span class="icn" aria-hidden="true"></span></summary><div class="a">ヒアリング・現地調査から、コンセプト設計、家具・家電・リネン・生活備品の選定、代理購入、組立設置、ゴミ処理、リスティング用の撮影まで、ワンストップで対応します。必要な工程だけの組み合わせも可能です。</div></details>
@@ -1165,7 +1173,7 @@ l3 129 -35 -22 c-19 -11 -41 -21 -50 -21 -8 0 -35 20 -59 44 -33 34 -52 45
         <p class="foot-tagline">予約される空間を、企画から設営まで。</p></div>
       <div class="foot-meta">
         <p><b>ミンパクインテリア</b><br>民泊・宿泊施設特化のインテリアプロデュース</p>
-        <p style="margin-top:12px">対応エリア：全国（北海道・東京・神奈川・大阪・京都・福岡・沖縄 ほか）</p>
+        <p style="margin-top:12px">対応エリア：全国（北海道・東京・神奈川・山梨・愛知・大阪・京都・岡山・広島・福岡・沖縄 ほか）</p>
         <nav class="foot-nav" aria-label="フッターナビ"><a href="#about">当サービス</a><a href="#service">サービス</a><a href="#plan">提案方法</a><a href="#area">対応エリア</a><a href="#flow">ご依頼の流れ</a><a href="#faq">FAQ</a><a href="#works">実績</a><a href="#contact">お問い合わせ</a></nav>
       </div>
     </div>
